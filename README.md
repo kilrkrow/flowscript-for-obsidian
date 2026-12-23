@@ -10,6 +10,7 @@ FlowScript code blocks in Obsidian normally display as raw text. This plugin run
 
 - **Inline rendering** — every ` ```flow ` block in a note becomes a live SVG diagram in reading and preview modes
 - **Full DSL support** — decisions, branches, loops and swimlanes all work exactly as in the [FlowScript editor](https://flowscript.foxanddoveconsulting.com/editor.html)
+- **Themes and titles** — pick from five themes and a title position in settings, or set them per diagram with `@theme` and `@title-position`
 - **Local compilation** — the FlowScript engine runs entirely inside Obsidian; no outbound requests
 - **Auto-update** — editing the code block and switching back to reading mode re-renders the diagram instantly
 - **Lightweight** — a single bundled JavaScript file; no background processes
